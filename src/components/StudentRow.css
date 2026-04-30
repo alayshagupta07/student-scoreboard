@@ -1,0 +1,182 @@
+.student-row {
+  border-bottom: 1px solid rgba(0, 245, 255, 0.06);
+  transition: background 0.2s;
+}
+
+.student-row:hover {
+  background: rgba(0, 245, 255, 0.04);
+}
+
+.student-row.flash {
+  animation: rowFlash 0.6s ease;
+}
+
+@keyframes rowFlash {
+  0% { background: rgba(0, 255, 136, 0.15); }
+  100% { background: transparent; }
+}
+
+.student-row td {
+  padding: 14px 16px;
+  vertical-align: middle;
+}
+
+.col-index {
+  color: var(--text-dim);
+  font-size: 11px;
+  letter-spacing: 1px;
+  width: 48px;
+}
+
+.id-badge {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--purple);
+  background: rgba(191, 90, 242, 0.1);
+  border: 1px solid rgba(191, 90, 242, 0.25);
+  padding: 3px 8px;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+.col-name {
+  font-size: 14px;
+  color: #e0eef8;
+  letter-spacing: 0.5px;
+}
+
+.score-display {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 90px;
+}
+
+.score-num {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.pass-color { color: var(--green); text-shadow: 0 0 10px var(--green); }
+.fail-color { color: var(--red); text-shadow: 0 0 10px var(--red); }
+
+.score-bar-bg {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 2px;
+  overflow: hidden;
+  width: 80px;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.bar-pass {
+  background: linear-gradient(90deg, var(--green-dim), var(--green));
+  box-shadow: 0 0 6px var(--green);
+}
+
+.bar-fail {
+  background: linear-gradient(90deg, var(--red-dim), var(--red));
+  box-shadow: 0 0 6px var(--red);
+}
+
+/* Update group */
+.update-group {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.score-input {
+  width: 64px;
+  background: rgba(0, 245, 255, 0.05);
+  border: 1px solid var(--border);
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  padding: 6px 8px;
+  border-radius: 3px;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.score-input:focus {
+  border-color: var(--cyan);
+  box-shadow: 0 0 10px rgba(0, 245, 255, 0.2);
+}
+
+.score-input::-webkit-inner-spin-button,
+.score-input::-webkit-outer-spin-button {
+  opacity: 0;
+}
+
+.btn-update {
+  background: rgba(0, 245, 255, 0.1);
+  border: 1px solid rgba(0, 245, 255, 0.35);
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 6px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-update:hover {
+  background: rgba(0, 245, 255, 0.2);
+  box-shadow: 0 0 12px rgba(0, 245, 255, 0.3);
+}
+
+/* Status badges */
+.status-badge {
+  font-family: var(--font-display);
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 5px 12px;
+  border-radius: 3px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.badge-pass {
+  color: var(--green);
+  background: rgba(0, 255, 136, 0.08);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  text-shadow: 0 0 8px var(--green);
+  box-shadow: 0 0 8px rgba(0, 255, 136, 0.1);
+}
+
+.badge-fail {
+  color: var(--red);
+  background: rgba(255, 45, 85, 0.08);
+  border: 1px solid rgba(255, 45, 85, 0.3);
+  text-shadow: 0 0 8px var(--red);
+  box-shadow: 0 0 8px rgba(255, 45, 85, 0.1);
+}
+
+/* Delete button */
+.btn-remove {
+  background: rgba(255, 45, 85, 0.08);
+  border: 1px solid rgba(255, 45, 85, 0.25);
+  color: var(--red);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 6px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-remove:hover {
+  background: rgba(255, 45, 85, 0.2);
+  box-shadow: 0 0 12px rgba(255, 45, 85, 0.3);
+}

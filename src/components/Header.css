@@ -1,0 +1,123 @@
+.header {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(0, 30, 60, 0.98) 0%, rgba(3, 7, 18, 0.9) 100%);
+  border-bottom: 1px solid var(--border-glow);
+  box-shadow: 0 0 40px rgba(0, 245, 255, 0.08);
+  padding: 28px 32px 0;
+  margin-bottom: 32px;
+}
+
+.header-top {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.logo-block {
+  font-family: var(--font-display);
+  font-size: 13px;
+  color: var(--cyan);
+  letter-spacing: 4px;
+  opacity: 0.7;
+  white-space: nowrap;
+}
+
+.title-block {
+  flex: 1;
+}
+
+.header-sub {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--text-dim);
+  margin-bottom: 6px;
+}
+
+.header-title {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 4vw, 36px);
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: 6px;
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(0, 245, 255, 0.3);
+}
+
+.header-line {
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), transparent);
+  margin-top: 10px;
+  width: 100%;
+  box-shadow: 0 0 8px var(--cyan);
+}
+
+.status-block {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--green);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px var(--green), 0 0 16px var(--green);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+/* Stats bar */
+.stats-bar {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  border-top: 1px solid var(--border);
+  padding: 16px 0;
+}
+
+.stat-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 20px;
+}
+
+.stat-label {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--text-dim);
+}
+
+.stat-value {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stat-value.cyan { color: var(--cyan); text-shadow: 0 0 12px var(--cyan); }
+.stat-value.green { color: var(--green); text-shadow: 0 0 12px var(--green); }
+.stat-value.red { color: var(--red); text-shadow: 0 0 12px var(--red); }
+.stat-value.yellow { color: var(--yellow); text-shadow: 0 0 12px var(--yellow); }
+
+.stat-divider {
+  color: var(--border-glow);
+  font-size: 10px;
+}
